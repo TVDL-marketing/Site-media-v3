@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#dbe7f7"/><stop offset="1" stop-color="#edf3fb"/></linearGradient></defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <circle cx="600" cy="400" r="110" fill="#ffffff" stroke="#bccde3" stroke-width="10"/>
+  <polygon points="570,340 690,400 570,460" fill="#145fac"/>
+  <text x="600" y="720" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" fill="#5f7087">Aperçu vidéo</text>
+</svg>

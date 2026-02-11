@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trigano VDL Media Center (Prototype)</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar hidden" id="topbar"></header>
+    <aside class="sidebar hidden" id="sidebar"></aside>
+    <main class="content" id="view" tabindex="-1" aria-live="polite"></main>
+    <div class="toast-stack" id="toastStack" aria-live="assertive"></div>
+  </div>
+  <script src="assets/js/dataService.js"></script>
+  <script src="assets/js/router.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

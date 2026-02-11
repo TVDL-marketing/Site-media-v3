@@ -1,0 +1,36 @@
+{
+  "challenger": [
+    "V114",
+    "V210",
+    "S217",
+    "X150"
+  ],
+  "chausson": [
+    "C514",
+    "C656",
+    "X650",
+    "S697"
+  ],
+  "caravelair": [
+    "ALBA426",
+    "ANTARES486",
+    "SPORTLINE410",
+    "ARTICA496"
+  ],
+  "sterckeman": [
+    "EASY390",
+    "EASY470",
+    "EVOLUTION490",
+    "STARLETT480"
+  ],
+  "rubis": [
+    "R45",
+    "R60",
+    "R72"
+  ],
+  "mini-freestyle": [
+    "MF300",
+    "MF360",
+    "MF400"
+  ]
+}

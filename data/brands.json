@@ -1,0 +1,64 @@
+[
+  {
+    "id": "challenger",
+    "name": "Challenger",
+    "accent": "#A81A17",
+    "availableTo": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "chausson",
+    "name": "Chausson",
+    "accent": "#438F29",
+    "availableTo": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "caravelair",
+    "name": "Caravelair",
+    "accent": "#145FAC",
+    "availableTo": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "sterckeman",
+    "name": "Sterckeman",
+    "accent": "#BE1824",
+    "availableTo": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "rubis",
+    "name": "Rubis",
+    "accent": "#706F6F",
+    "availableTo": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "mini-freestyle",
+    "name": "Mini Freestyle",
+    "accent": "#FDB813",
+    "availableTo": [
+      "staff",
+      "dealer"
+    ]
+  }
+]
