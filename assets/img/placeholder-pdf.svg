@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef2f7"/>
+  <rect x="340" y="90" width="520" height="620" rx="18" fill="#fff" stroke="#ccd5e2" stroke-width="8"/>
+  <rect x="410" y="210" width="380" height="24" rx="12" fill="#d6dfeb"/>
+  <rect x="410" y="280" width="320" height="24" rx="12" fill="#d6dfeb"/>
+  <rect x="410" y="350" width="360" height="24" rx="12" fill="#d6dfeb"/>
+  <text x="600" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="46" fill="#a81a17">PDF</text>
+  <text x="600" y="760" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" fill="#5f7087">Aperçu document</text>
+</svg>

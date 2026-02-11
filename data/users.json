@@ -1,0 +1,30 @@
+[
+  {
+    "id": "u1",
+    "email": "staff@trigano-vdl.demo",
+    "name": "Camille Martin",
+    "role": "staff",
+    "roleLabel": "Personnel Trigano VDL"
+  },
+  {
+    "id": "u2",
+    "email": "dealer@trigano-vdl.demo",
+    "name": "Lucas Bernard",
+    "role": "dealer",
+    "roleLabel": "Distributeur / Agent"
+  },
+  {
+    "id": "u3",
+    "email": "press.pro@trigano-vdl.demo",
+    "name": "Emma Leroy",
+    "role": "press-specialized",
+    "roleLabel": "Presse spécialisée"
+  },
+  {
+    "id": "u4",
+    "email": "press@trigano-vdl.demo",
+    "name": "Noah Petit",
+    "role": "press-general",
+    "roleLabel": "Presse généraliste"
+  }
+]

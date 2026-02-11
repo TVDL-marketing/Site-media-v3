@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef2f7"/>
+  <rect x="220" y="160" width="760" height="480" rx="30" fill="#d8e1ee"/>
+  <circle cx="460" cy="360" r="72" fill="#b8c8dd"/>
+  <path d="M300 560L520 380L690 520L820 430L930 560" stroke="#8ca6c4" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="710" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" fill="#5f7087">Aperçu image</text>
+</svg>

@@ -1,0 +1,2419 @@
+[
+  {
+    "id": "CNT001",
+    "brand": "challenger",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Challenger 2025 #1",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Challenger millésime 2025.",
+    "year": 2025,
+    "language": "SE",
+    "models": [
+      "X150"
+    ],
+    "tags": [
+      "compact",
+      "fiche produit",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "640 KB",
+    "date": "2025-04-16",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT002",
+    "brand": "challenger",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Challenger 2022 #2",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Challenger millésime 2022.",
+    "year": 2022,
+    "language": "SE",
+    "models": [
+      "X150",
+      "V210"
+    ],
+    "tags": [
+      "caravane",
+      "technique",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "640 KB",
+    "date": "2025-07-18",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT003",
+    "brand": "challenger",
+    "category": "Catalogues et book vendeur",
+    "title": "Catalogues et book vendeur Challenger 2026 #1",
+    "description": "Ressource catalogues et book vendeur pour la gamme Challenger millésime 2026.",
+    "year": 2026,
+    "language": "DE",
+    "models": [
+      "S217"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "compact",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "640 KB",
+    "date": "2024-02-25",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT004",
+    "brand": "challenger",
+    "category": "Catalogues et book vendeur",
+    "title": "Catalogues et book vendeur Challenger 2025 #2",
+    "description": "Ressource catalogues et book vendeur pour la gamme Challenger millésime 2025.",
+    "year": 2025,
+    "language": "NL",
+    "models": [
+      "S217",
+      "X150"
+    ],
+    "tags": [
+      "caravane",
+      "compact",
+      "fiche produit"
+    ],
+    "fileType": "zip",
+    "fileSize": "110 MB",
+    "date": "2024-01-14",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT005",
+    "brand": "challenger",
+    "category": "Dossiers presse",
+    "title": "Dossiers presse Challenger 2024 #1",
+    "description": "Ressource dossiers presse pour la gamme Challenger millésime 2024.",
+    "year": 2024,
+    "language": "FI",
+    "models": [
+      "S217",
+      "V210"
+    ],
+    "tags": [
+      "compact",
+      "fiche produit",
+      "technique",
+      "vente"
+    ],
+    "fileType": "jpg",
+    "fileSize": "110 MB",
+    "date": "2025-01-21",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT006",
+    "brand": "challenger",
+    "category": "Dossiers presse",
+    "title": "Dossiers presse Challenger 2025 #2",
+    "description": "Ressource dossiers presse pour la gamme Challenger millésime 2025.",
+    "year": 2025,
+    "language": "DE",
+    "models": [
+      "V210",
+      "X150"
+    ],
+    "tags": [
+      "famille",
+      "fiche produit",
+      "media"
+    ],
+    "fileType": "zip",
+    "fileSize": "1.2 GB",
+    "date": "2023-09-17",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT007",
+    "brand": "challenger",
+    "category": "Bannières web et publicité",
+    "title": "Bannières web et publicité Challenger 2025 #1",
+    "description": "Ressource bannières web et publicité pour la gamme Challenger millésime 2025.",
+    "year": 2025,
+    "language": "FI",
+    "models": [
+      "V210",
+      "X150"
+    ],
+    "tags": [
+      "camping-car",
+      "compact",
+      "media"
+    ],
+    "fileType": "zip",
+    "fileSize": "1.2 GB",
+    "date": "2026-01-07",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT008",
+    "brand": "challenger",
+    "category": "Bannières web et publicité",
+    "title": "Bannières web et publicité Challenger 2022 #2",
+    "description": "Ressource bannières web et publicité pour la gamme Challenger millésime 2022.",
+    "year": 2022,
+    "language": "FR",
+    "models": [
+      "V114"
+    ],
+    "tags": [
+      "camping-car",
+      "famille",
+      "premium"
+    ],
+    "fileType": "jpg",
+    "fileSize": "640 KB",
+    "date": "2025-08-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT009",
+    "brand": "challenger",
+    "category": "Logos",
+    "title": "Logos Challenger 2023 #1",
+    "description": "Ressource logos pour la gamme Challenger millésime 2023.",
+    "year": 2023,
+    "language": "SE",
+    "models": [
+      "V114"
+    ],
+    "tags": [
+      "compact",
+      "media",
+      "nouveauté"
+    ],
+    "fileType": "jpg",
+    "fileSize": "24 MB",
+    "date": "2025-07-23",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT010",
+    "brand": "challenger",
+    "category": "Logos",
+    "title": "Logos Challenger 2026 #2",
+    "description": "Ressource logos pour la gamme Challenger millésime 2026.",
+    "year": 2026,
+    "language": "EN",
+    "models": [
+      "V114"
+    ],
+    "tags": [
+      "2026",
+      "media",
+      "nouveauté",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "24 MB",
+    "date": "2025-04-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT011",
+    "brand": "challenger",
+    "category": "Photos HD",
+    "title": "Photos HD Challenger 2026 #1",
+    "description": "Ressource photos hd pour la gamme Challenger millésime 2026.",
+    "year": 2026,
+    "language": "SE",
+    "models": [
+      "V114"
+    ],
+    "tags": [
+      "2026",
+      "media",
+      "nouveauté",
+      "premium"
+    ],
+    "fileType": "jpg",
+    "fileSize": "8.1 MB",
+    "date": "2025-12-09",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT012",
+    "brand": "challenger",
+    "category": "Photos HD",
+    "title": "Photos HD Challenger 2026 #2",
+    "description": "Ressource photos hd pour la gamme Challenger millésime 2026.",
+    "year": 2026,
+    "language": "FR",
+    "models": [
+      "S217",
+      "V210"
+    ],
+    "tags": [
+      "2026",
+      "famille",
+      "fiche produit",
+      "nouveauté"
+    ],
+    "fileType": "pdf",
+    "fileSize": "24 MB",
+    "date": "2023-12-04",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT013",
+    "brand": "challenger",
+    "category": "Vidéos",
+    "title": "Vidéos Challenger 2026 #1",
+    "description": "Ressource vidéos pour la gamme Challenger millésime 2026.",
+    "year": 2026,
+    "language": "NL",
+    "models": [
+      "V210",
+      "V114"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "fiche produit",
+      "nouveauté"
+    ],
+    "fileType": "jpg",
+    "fileSize": "8.1 MB",
+    "date": "2024-08-03",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT014",
+    "brand": "challenger",
+    "category": "Vidéos",
+    "title": "Vidéos Challenger 2025 #2",
+    "description": "Ressource vidéos pour la gamme Challenger millésime 2025.",
+    "year": 2025,
+    "language": "NL",
+    "models": [
+      "S217",
+      "V114"
+    ],
+    "tags": [
+      "famille",
+      "media",
+      "technique"
+    ],
+    "fileType": "zip",
+    "fileSize": "1.2 GB",
+    "date": "2025-12-28",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT015",
+    "brand": "challenger",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Challenger 2024 #1",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Challenger millésime 2024.",
+    "year": 2024,
+    "language": "IT",
+    "models": [
+      "V114"
+    ],
+    "tags": [
+      "caravane",
+      "nouveauté",
+      "vente"
+    ],
+    "fileType": "tool",
+    "fileSize": "8.1 MB",
+    "date": "2025-10-09",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT016",
+    "brand": "challenger",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Challenger 2025 #2",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Challenger millésime 2025.",
+    "year": 2025,
+    "language": "ES",
+    "models": [
+      "V210"
+    ],
+    "tags": [
+      "camping-car",
+      "famille",
+      "fiche produit"
+    ],
+    "fileType": "jpg",
+    "fileSize": "2.4 MB",
+    "date": "2024-05-20",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT017",
+    "brand": "chausson",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Chausson 2024 #1",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Chausson millésime 2024.",
+    "year": 2024,
+    "language": "SE",
+    "models": [
+      "C514"
+    ],
+    "tags": [
+      "camping-car",
+      "caravane",
+      "technique"
+    ],
+    "fileType": "tool",
+    "fileSize": "640 KB",
+    "date": "2024-01-05",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT018",
+    "brand": "chausson",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Chausson 2026 #2",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Chausson millésime 2026.",
+    "year": 2026,
+    "language": "DE",
+    "models": [
+      "C514"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "media",
+      "premium"
+    ],
+    "fileType": "pdf",
+    "fileSize": "2.4 MB",
+    "date": "2024-07-31",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT019",
+    "brand": "chausson",
+    "category": "Documents vendeur",
+    "title": "Documents vendeur Chausson 2024 #1",
+    "description": "Ressource documents vendeur pour la gamme Chausson millésime 2024.",
+    "year": 2024,
+    "language": "ES",
+    "models": [
+      "S697",
+      "C514"
+    ],
+    "tags": [
+      "media",
+      "nouveauté",
+      "technique"
+    ],
+    "fileType": "zip",
+    "fileSize": "640 KB",
+    "date": "2024-05-20",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT020",
+    "brand": "chausson",
+    "category": "Documents vendeur",
+    "title": "Documents vendeur Chausson 2026 #2",
+    "description": "Ressource documents vendeur pour la gamme Chausson millésime 2026.",
+    "year": 2026,
+    "language": "NO",
+    "models": [
+      "C514"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "compact",
+      "nouveauté"
+    ],
+    "fileType": "zip",
+    "fileSize": "640 KB",
+    "date": "2025-01-05",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT021",
+    "brand": "chausson",
+    "category": "Circulaires",
+    "title": "Circulaires Chausson 2026 #1",
+    "description": "Ressource circulaires pour la gamme Chausson millésime 2026.",
+    "year": 2026,
+    "language": "SE",
+    "models": [
+      "C514",
+      "X650"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "famille",
+      "media"
+    ],
+    "fileType": "mp4",
+    "fileSize": "8.1 MB",
+    "date": "2023-09-08",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT022",
+    "brand": "chausson",
+    "category": "Circulaires",
+    "title": "Circulaires Chausson 2024 #2",
+    "description": "Ressource circulaires pour la gamme Chausson millésime 2024.",
+    "year": 2024,
+    "language": "NO",
+    "models": [
+      "C514",
+      "C656"
+    ],
+    "tags": [
+      "camping-car",
+      "fiche produit",
+      "premium"
+    ],
+    "fileType": "pdf",
+    "fileSize": "2.4 MB",
+    "date": "2025-03-30",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT023",
+    "brand": "chausson",
+    "category": "Logos",
+    "title": "Logos Chausson 2026 #1",
+    "description": "Ressource logos pour la gamme Chausson millésime 2026.",
+    "year": 2026,
+    "language": "NO",
+    "models": [
+      "C656"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "compact",
+      "premium"
+    ],
+    "fileType": "mp4",
+    "fileSize": "110 MB",
+    "date": "2024-01-13",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT024",
+    "brand": "chausson",
+    "category": "Logos",
+    "title": "Logos Chausson 2025 #2",
+    "description": "Ressource logos pour la gamme Chausson millésime 2025.",
+    "year": 2025,
+    "language": "EN",
+    "models": [
+      "C514",
+      "C656"
+    ],
+    "tags": [
+      "camping-car",
+      "compact",
+      "media"
+    ],
+    "fileType": "mp4",
+    "fileSize": "1.2 GB",
+    "date": "2024-12-11",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT025",
+    "brand": "chausson",
+    "category": "Vidéos",
+    "title": "Vidéos Chausson 2022 #1",
+    "description": "Ressource vidéos pour la gamme Chausson millésime 2022.",
+    "year": 2022,
+    "language": "FR",
+    "models": [
+      "S697"
+    ],
+    "tags": [
+      "compact",
+      "famille",
+      "fiche produit"
+    ],
+    "fileType": "pdf",
+    "fileSize": "110 MB",
+    "date": "2025-08-24",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT026",
+    "brand": "chausson",
+    "category": "Vidéos",
+    "title": "Vidéos Chausson 2024 #2",
+    "description": "Ressource vidéos pour la gamme Chausson millésime 2024.",
+    "year": 2024,
+    "language": "SE",
+    "models": [
+      "S697",
+      "X650"
+    ],
+    "tags": [
+      "famille",
+      "fiche produit",
+      "technique"
+    ],
+    "fileType": "mp4",
+    "fileSize": "8.1 MB",
+    "date": "2025-08-08",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT027",
+    "brand": "chausson",
+    "category": "Implantations",
+    "title": "Implantations Chausson 2025 #1",
+    "description": "Ressource implantations pour la gamme Chausson millésime 2025.",
+    "year": 2025,
+    "language": "EN",
+    "models": [
+      "C514",
+      "X650"
+    ],
+    "tags": [
+      "camping-car",
+      "caravane",
+      "compact"
+    ],
+    "fileType": "mp4",
+    "fileSize": "640 KB",
+    "date": "2025-08-18",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT028",
+    "brand": "chausson",
+    "category": "Implantations",
+    "title": "Implantations Chausson 2023 #2",
+    "description": "Ressource implantations pour la gamme Chausson millésime 2023.",
+    "year": 2023,
+    "language": "DE",
+    "models": [
+      "C514"
+    ],
+    "tags": [
+      "famille",
+      "premium",
+      "technique"
+    ],
+    "fileType": "pdf",
+    "fileSize": "1.2 GB",
+    "date": "2024-02-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT029",
+    "brand": "chausson",
+    "category": "Bannières web et publicité",
+    "title": "Bannières web et publicité Chausson 2023 #1",
+    "description": "Ressource bannières web et publicité pour la gamme Chausson millésime 2023.",
+    "year": 2023,
+    "language": "IT",
+    "models": [
+      "C656",
+      "X650"
+    ],
+    "tags": [
+      "camping-car",
+      "caravane",
+      "technique"
+    ],
+    "fileType": "mp4",
+    "fileSize": "2.4 MB",
+    "date": "2025-02-13",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT030",
+    "brand": "chausson",
+    "category": "Bannières web et publicité",
+    "title": "Bannières web et publicité Chausson 2025 #2",
+    "description": "Ressource bannières web et publicité pour la gamme Chausson millésime 2025.",
+    "year": 2025,
+    "language": "NO",
+    "models": [
+      "C656"
+    ],
+    "tags": [
+      "compact",
+      "premium",
+      "technique"
+    ],
+    "fileType": "mp4",
+    "fileSize": "640 KB",
+    "date": "2023-12-31",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT031",
+    "brand": "chausson",
+    "category": "360°",
+    "title": "360° Chausson 2026 #1",
+    "description": "Ressource 360° pour la gamme Chausson millésime 2026.",
+    "year": 2026,
+    "language": "DE",
+    "models": [
+      "S697"
+    ],
+    "tags": [
+      "2026",
+      "nouveauté",
+      "technique",
+      "vente"
+    ],
+    "fileType": "zip",
+    "fileSize": "110 MB",
+    "date": "2025-04-10",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT032",
+    "brand": "chausson",
+    "category": "360°",
+    "title": "360° Chausson 2026 #2",
+    "description": "Ressource 360° pour la gamme Chausson millésime 2026.",
+    "year": 2026,
+    "language": "NL",
+    "models": [
+      "X650",
+      "S697"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "premium",
+      "vente"
+    ],
+    "fileType": "zip",
+    "fileSize": "110 MB",
+    "date": "2023-10-03",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT033",
+    "brand": "caravelair",
+    "category": "Essais presse",
+    "title": "Essais presse Caravelair 2026 #1",
+    "description": "Ressource essais presse pour la gamme Caravelair millésime 2026.",
+    "year": 2026,
+    "language": "ES",
+    "models": [
+      "ARTICA496"
+    ],
+    "tags": [
+      "2026",
+      "media",
+      "premium",
+      "technique"
+    ],
+    "fileType": "pdf",
+    "fileSize": "2.4 MB",
+    "date": "2024-12-12",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT034",
+    "brand": "caravelair",
+    "category": "Essais presse",
+    "title": "Essais presse Caravelair 2023 #2",
+    "description": "Ressource essais presse pour la gamme Caravelair millésime 2023.",
+    "year": 2023,
+    "language": "DE",
+    "models": [
+      "ANTARES486",
+      "ARTICA496"
+    ],
+    "tags": [
+      "fiche produit",
+      "nouveauté",
+      "technique"
+    ],
+    "fileType": "jpg",
+    "fileSize": "640 KB",
+    "date": "2025-07-22",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT035",
+    "brand": "caravelair",
+    "category": "Implantations",
+    "title": "Implantations Caravelair 2025 #1",
+    "description": "Ressource implantations pour la gamme Caravelair millésime 2025.",
+    "year": 2025,
+    "language": "FR",
+    "models": [
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "camping-car",
+      "fiche produit",
+      "vente"
+    ],
+    "fileType": "jpg",
+    "fileSize": "640 KB",
+    "date": "2024-09-06",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT036",
+    "brand": "caravelair",
+    "category": "Implantations",
+    "title": "Implantations Caravelair 2022 #2",
+    "description": "Ressource implantations pour la gamme Caravelair millésime 2022.",
+    "year": 2022,
+    "language": "NO",
+    "models": [
+      "SPORTLINE410",
+      "ARTICA496"
+    ],
+    "tags": [
+      "camping-car",
+      "compact",
+      "nouveauté"
+    ],
+    "fileType": "mp4",
+    "fileSize": "8.1 MB",
+    "date": "2023-11-30",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT037",
+    "brand": "caravelair",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Caravelair 2024 #1",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Caravelair millésime 2024.",
+    "year": 2024,
+    "language": "DE",
+    "models": [
+      "ANTARES486",
+      "ALBA426"
+    ],
+    "tags": [
+      "fiche produit",
+      "media",
+      "technique"
+    ],
+    "fileType": "zip",
+    "fileSize": "1.2 GB",
+    "date": "2025-03-20",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT038",
+    "brand": "caravelair",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Caravelair 2026 #2",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Caravelair millésime 2026.",
+    "year": 2026,
+    "language": "FR",
+    "models": [
+      "ALBA426",
+      "ANTARES486"
+    ],
+    "tags": [
+      "2026",
+      "fiche produit",
+      "technique",
+      "vente"
+    ],
+    "fileType": "mp4",
+    "fileSize": "8.1 MB",
+    "date": "2023-08-08",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT039",
+    "brand": "caravelair",
+    "category": "Catalogues et book vendeur",
+    "title": "Catalogues et book vendeur Caravelair 2024 #1",
+    "description": "Ressource catalogues et book vendeur pour la gamme Caravelair millésime 2024.",
+    "year": 2024,
+    "language": "FI",
+    "models": [
+      "ARTICA496"
+    ],
+    "tags": [
+      "camping-car",
+      "famille",
+      "media"
+    ],
+    "fileType": "zip",
+    "fileSize": "24 MB",
+    "date": "2025-03-10",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT040",
+    "brand": "caravelair",
+    "category": "Catalogues et book vendeur",
+    "title": "Catalogues et book vendeur Caravelair 2026 #2",
+    "description": "Ressource catalogues et book vendeur pour la gamme Caravelair millésime 2026.",
+    "year": 2026,
+    "language": "ES",
+    "models": [
+      "ALBA426",
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "technique",
+      "vente"
+    ],
+    "fileType": "mp4",
+    "fileSize": "640 KB",
+    "date": "2024-04-12",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT041",
+    "brand": "caravelair",
+    "category": "Logos",
+    "title": "Logos Caravelair 2026 #1",
+    "description": "Ressource logos pour la gamme Caravelair millésime 2026.",
+    "year": 2026,
+    "language": "FI",
+    "models": [
+      "ARTICA496"
+    ],
+    "tags": [
+      "2026",
+      "famille",
+      "premium",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "2.4 MB",
+    "date": "2025-09-23",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT042",
+    "brand": "caravelair",
+    "category": "Logos",
+    "title": "Logos Caravelair 2026 #2",
+    "description": "Ressource logos pour la gamme Caravelair millésime 2026.",
+    "year": 2026,
+    "language": "NL",
+    "models": [
+      "ANTARES486",
+      "ARTICA496"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "compact",
+      "fiche produit"
+    ],
+    "fileType": "zip",
+    "fileSize": "24 MB",
+    "date": "2025-07-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT043",
+    "brand": "caravelair",
+    "category": "360°",
+    "title": "360° Caravelair 2025 #1",
+    "description": "Ressource 360° pour la gamme Caravelair millésime 2025.",
+    "year": 2025,
+    "language": "NO",
+    "models": [
+      "ANTARES486",
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "compact",
+      "famille",
+      "premium"
+    ],
+    "fileType": "mp4",
+    "fileSize": "8.1 MB",
+    "date": "2025-10-06",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT044",
+    "brand": "caravelair",
+    "category": "360°",
+    "title": "360° Caravelair 2023 #2",
+    "description": "Ressource 360° pour la gamme Caravelair millésime 2023.",
+    "year": 2023,
+    "language": "DE",
+    "models": [
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "caravane",
+      "compact",
+      "vente"
+    ],
+    "fileType": "zip",
+    "fileSize": "8.1 MB",
+    "date": "2025-04-15",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT045",
+    "brand": "caravelair",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Caravelair 2023 #1",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Caravelair millésime 2023.",
+    "year": 2023,
+    "language": "NL",
+    "models": [
+      "ARTICA496",
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "compact",
+      "famille",
+      "vente"
+    ],
+    "fileType": "tool",
+    "fileSize": "1.2 GB",
+    "date": "2024-12-02",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT046",
+    "brand": "caravelair",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Caravelair 2024 #2",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Caravelair millésime 2024.",
+    "year": 2024,
+    "language": "IT",
+    "models": [
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "caravane",
+      "fiche produit",
+      "technique"
+    ],
+    "fileType": "mp4",
+    "fileSize": "24 MB",
+    "date": "2025-01-18",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT047",
+    "brand": "caravelair",
+    "category": "Documents vendeur",
+    "title": "Documents vendeur Caravelair 2026 #1",
+    "description": "Ressource documents vendeur pour la gamme Caravelair millésime 2026.",
+    "year": 2026,
+    "language": "SE",
+    "models": [
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "caravane",
+      "nouveauté"
+    ],
+    "fileType": "pdf",
+    "fileSize": "24 MB",
+    "date": "2025-07-28",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT048",
+    "brand": "caravelair",
+    "category": "Documents vendeur",
+    "title": "Documents vendeur Caravelair 2026 #2",
+    "description": "Ressource documents vendeur pour la gamme Caravelair millésime 2026.",
+    "year": 2026,
+    "language": "ES",
+    "models": [
+      "SPORTLINE410"
+    ],
+    "tags": [
+      "2026",
+      "famille",
+      "media",
+      "technique"
+    ],
+    "fileType": "zip",
+    "fileSize": "110 MB",
+    "date": "2024-04-02",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT049",
+    "brand": "sterckeman",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Sterckeman 2026 #1",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Sterckeman millésime 2026.",
+    "year": 2026,
+    "language": "NL",
+    "models": [
+      "EASY470",
+      "STARLETT480"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "compact",
+      "famille"
+    ],
+    "fileType": "tool",
+    "fileSize": "8.1 MB",
+    "date": "2025-05-08",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT050",
+    "brand": "sterckeman",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Sterckeman 2024 #2",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Sterckeman millésime 2024.",
+    "year": 2024,
+    "language": "FR",
+    "models": [
+      "EVOLUTION490",
+      "STARLETT480"
+    ],
+    "tags": [
+      "camping-car",
+      "caravane",
+      "media"
+    ],
+    "fileType": "pdf",
+    "fileSize": "110 MB",
+    "date": "2024-10-18",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT051",
+    "brand": "sterckeman",
+    "category": "Logos",
+    "title": "Logos Sterckeman 2024 #1",
+    "description": "Ressource logos pour la gamme Sterckeman millésime 2024.",
+    "year": 2024,
+    "language": "SE",
+    "models": [
+      "EASY390",
+      "EASY470"
+    ],
+    "tags": [
+      "nouveauté",
+      "premium",
+      "technique"
+    ],
+    "fileType": "jpg",
+    "fileSize": "110 MB",
+    "date": "2024-09-01",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT052",
+    "brand": "sterckeman",
+    "category": "Logos",
+    "title": "Logos Sterckeman 2025 #2",
+    "description": "Ressource logos pour la gamme Sterckeman millésime 2025.",
+    "year": 2025,
+    "language": "SE",
+    "models": [
+      "STARLETT480"
+    ],
+    "tags": [
+      "caravane",
+      "fiche produit",
+      "technique"
+    ],
+    "fileType": "mp4",
+    "fileSize": "110 MB",
+    "date": "2024-07-27",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT053",
+    "brand": "sterckeman",
+    "category": "Circulaires",
+    "title": "Circulaires Sterckeman 2025 #1",
+    "description": "Ressource circulaires pour la gamme Sterckeman millésime 2025.",
+    "year": 2025,
+    "language": "FI",
+    "models": [
+      "EASY470",
+      "EASY390"
+    ],
+    "tags": [
+      "camping-car",
+      "caravane",
+      "technique"
+    ],
+    "fileType": "pdf",
+    "fileSize": "24 MB",
+    "date": "2024-10-04",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT054",
+    "brand": "sterckeman",
+    "category": "Circulaires",
+    "title": "Circulaires Sterckeman 2024 #2",
+    "description": "Ressource circulaires pour la gamme Sterckeman millésime 2024.",
+    "year": 2024,
+    "language": "NL",
+    "models": [
+      "EASY390",
+      "EVOLUTION490"
+    ],
+    "tags": [
+      "caravane",
+      "nouveauté",
+      "premium"
+    ],
+    "fileType": "pdf",
+    "fileSize": "8.1 MB",
+    "date": "2024-11-04",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT055",
+    "brand": "sterckeman",
+    "category": "Photos basse définition",
+    "title": "Photos basse définition Sterckeman 2024 #1",
+    "description": "Ressource photos basse définition pour la gamme Sterckeman millésime 2024.",
+    "year": 2024,
+    "language": "NO",
+    "models": [
+      "STARLETT480",
+      "EASY390"
+    ],
+    "tags": [
+      "camping-car",
+      "fiche produit",
+      "premium"
+    ],
+    "fileType": "pdf",
+    "fileSize": "8.1 MB",
+    "date": "2024-06-22",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT056",
+    "brand": "sterckeman",
+    "category": "Photos basse définition",
+    "title": "Photos basse définition Sterckeman 2026 #2",
+    "description": "Ressource photos basse définition pour la gamme Sterckeman millésime 2026.",
+    "year": 2026,
+    "language": "FI",
+    "models": [
+      "EASY470"
+    ],
+    "tags": [
+      "2026",
+      "compact",
+      "nouveauté",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "1.2 GB",
+    "date": "2024-07-23",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT057",
+    "brand": "sterckeman",
+    "category": "360°",
+    "title": "360° Sterckeman 2023 #1",
+    "description": "Ressource 360° pour la gamme Sterckeman millésime 2023.",
+    "year": 2023,
+    "language": "DE",
+    "models": [
+      "STARLETT480",
+      "EASY390"
+    ],
+    "tags": [
+      "camping-car",
+      "premium",
+      "vente"
+    ],
+    "fileType": "jpg",
+    "fileSize": "2.4 MB",
+    "date": "2024-09-25",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT058",
+    "brand": "sterckeman",
+    "category": "360°",
+    "title": "360° Sterckeman 2026 #2",
+    "description": "Ressource 360° pour la gamme Sterckeman millésime 2026.",
+    "year": 2026,
+    "language": "NL",
+    "models": [
+      "STARLETT480"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "media",
+      "technique"
+    ],
+    "fileType": "pdf",
+    "fileSize": "640 KB",
+    "date": "2025-09-30",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT059",
+    "brand": "sterckeman",
+    "category": "Dossiers presse",
+    "title": "Dossiers presse Sterckeman 2023 #1",
+    "description": "Ressource dossiers presse pour la gamme Sterckeman millésime 2023.",
+    "year": 2023,
+    "language": "SE",
+    "models": [
+      "EASY470"
+    ],
+    "tags": [
+      "compact",
+      "famille",
+      "premium"
+    ],
+    "fileType": "jpg",
+    "fileSize": "110 MB",
+    "date": "2025-09-04",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT060",
+    "brand": "sterckeman",
+    "category": "Dossiers presse",
+    "title": "Dossiers presse Sterckeman 2026 #2",
+    "description": "Ressource dossiers presse pour la gamme Sterckeman millésime 2026.",
+    "year": 2026,
+    "language": "NO",
+    "models": [
+      "EASY390"
+    ],
+    "tags": [
+      "2026",
+      "famille",
+      "fiche produit",
+      "media",
+      "technique"
+    ],
+    "fileType": "mp4",
+    "fileSize": "8.1 MB",
+    "date": "2024-11-11",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT061",
+    "brand": "sterckeman",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Sterckeman 2024 #1",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Sterckeman millésime 2024.",
+    "year": 2024,
+    "language": "ES",
+    "models": [
+      "EASY470"
+    ],
+    "tags": [
+      "nouveauté",
+      "premium",
+      "technique"
+    ],
+    "fileType": "pdf",
+    "fileSize": "1.2 GB",
+    "date": "2025-08-27",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT062",
+    "brand": "sterckeman",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Sterckeman 2025 #2",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Sterckeman millésime 2025.",
+    "year": 2025,
+    "language": "ES",
+    "models": [
+      "EASY390",
+      "EVOLUTION490"
+    ],
+    "tags": [
+      "caravane",
+      "compact",
+      "nouveauté"
+    ],
+    "fileType": "mp4",
+    "fileSize": "1.2 GB",
+    "date": "2025-06-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT063",
+    "brand": "sterckeman",
+    "category": "Implantations",
+    "title": "Implantations Sterckeman 2022 #1",
+    "description": "Ressource implantations pour la gamme Sterckeman millésime 2022.",
+    "year": 2022,
+    "language": "NO",
+    "models": [
+      "EASY390"
+    ],
+    "tags": [
+      "caravane",
+      "famille",
+      "premium"
+    ],
+    "fileType": "jpg",
+    "fileSize": "24 MB",
+    "date": "2024-01-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT064",
+    "brand": "sterckeman",
+    "category": "Implantations",
+    "title": "Implantations Sterckeman 2023 #2",
+    "description": "Ressource implantations pour la gamme Sterckeman millésime 2023.",
+    "year": 2023,
+    "language": "FR",
+    "models": [
+      "STARLETT480",
+      "EVOLUTION490"
+    ],
+    "tags": [
+      "camping-car",
+      "famille",
+      "fiche produit"
+    ],
+    "fileType": "pdf",
+    "fileSize": "1.2 GB",
+    "date": "2024-01-27",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT065",
+    "brand": "rubis",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Rubis 2024 #1",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Rubis millésime 2024.",
+    "year": 2024,
+    "language": "DE",
+    "models": [
+      "R60"
+    ],
+    "tags": [
+      "caravane",
+      "fiche produit",
+      "vente"
+    ],
+    "fileType": "tool",
+    "fileSize": "24 MB",
+    "date": "2024-12-19",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT066",
+    "brand": "rubis",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Rubis 2025 #2",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Rubis millésime 2025.",
+    "year": 2025,
+    "language": "NO",
+    "models": [
+      "R72"
+    ],
+    "tags": [
+      "fiche produit",
+      "media",
+      "premium"
+    ],
+    "fileType": "mp4",
+    "fileSize": "640 KB",
+    "date": "2025-02-04",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT067",
+    "brand": "rubis",
+    "category": "Vidéos",
+    "title": "Vidéos Rubis 2026 #1",
+    "description": "Ressource vidéos pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "ES",
+    "models": [
+      "R72",
+      "R60"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "famille",
+      "media"
+    ],
+    "fileType": "jpg",
+    "fileSize": "8.1 MB",
+    "date": "2024-07-16",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT068",
+    "brand": "rubis",
+    "category": "Vidéos",
+    "title": "Vidéos Rubis 2023 #2",
+    "description": "Ressource vidéos pour la gamme Rubis millésime 2023.",
+    "year": 2023,
+    "language": "FR",
+    "models": [
+      "R45"
+    ],
+    "tags": [
+      "compact",
+      "nouveauté",
+      "premium"
+    ],
+    "fileType": "mp4",
+    "fileSize": "24 MB",
+    "date": "2024-07-18",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT069",
+    "brand": "rubis",
+    "category": "Catalogues et book vendeur",
+    "title": "Catalogues et book vendeur Rubis 2026 #1",
+    "description": "Ressource catalogues et book vendeur pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "NO",
+    "models": [
+      "R45",
+      "R60"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "famille",
+      "nouveauté"
+    ],
+    "fileType": "mp4",
+    "fileSize": "8.1 MB",
+    "date": "2025-08-14",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT070",
+    "brand": "rubis",
+    "category": "Catalogues et book vendeur",
+    "title": "Catalogues et book vendeur Rubis 2026 #2",
+    "description": "Ressource catalogues et book vendeur pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "NO",
+    "models": [
+      "R72"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "famille",
+      "fiche produit"
+    ],
+    "fileType": "zip",
+    "fileSize": "110 MB",
+    "date": "2023-10-18",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT071",
+    "brand": "rubis",
+    "category": "Photos basse définition",
+    "title": "Photos basse définition Rubis 2024 #1",
+    "description": "Ressource photos basse définition pour la gamme Rubis millésime 2024.",
+    "year": 2024,
+    "language": "IT",
+    "models": [
+      "R72"
+    ],
+    "tags": [
+      "compact",
+      "media",
+      "premium"
+    ],
+    "fileType": "jpg",
+    "fileSize": "640 KB",
+    "date": "2024-04-25",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT072",
+    "brand": "rubis",
+    "category": "Photos basse définition",
+    "title": "Photos basse définition Rubis 2024 #2",
+    "description": "Ressource photos basse définition pour la gamme Rubis millésime 2024.",
+    "year": 2024,
+    "language": "ES",
+    "models": [
+      "R72"
+    ],
+    "tags": [
+      "famille",
+      "nouveauté",
+      "vente"
+    ],
+    "fileType": "zip",
+    "fileSize": "1.2 GB",
+    "date": "2025-05-05",
+    "access": [
+      "staff",
+      "dealer",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT073",
+    "brand": "rubis",
+    "category": "Implantations",
+    "title": "Implantations Rubis 2026 #1",
+    "description": "Ressource implantations pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "SE",
+    "models": [
+      "R45",
+      "R60"
+    ],
+    "tags": [
+      "2026",
+      "fiche produit",
+      "media",
+      "technique"
+    ],
+    "fileType": "zip",
+    "fileSize": "24 MB",
+    "date": "2025-06-09",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT074",
+    "brand": "rubis",
+    "category": "Implantations",
+    "title": "Implantations Rubis 2026 #2",
+    "description": "Ressource implantations pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "FI",
+    "models": [
+      "R72"
+    ],
+    "tags": [
+      "2026",
+      "media",
+      "nouveauté",
+      "technique"
+    ],
+    "fileType": "pdf",
+    "fileSize": "1.2 GB",
+    "date": "2024-11-01",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT075",
+    "brand": "rubis",
+    "category": "Logos",
+    "title": "Logos Rubis 2026 #1",
+    "description": "Ressource logos pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "FI",
+    "models": [
+      "R60"
+    ],
+    "tags": [
+      "2026",
+      "compact",
+      "fiche produit",
+      "vente"
+    ],
+    "fileType": "mp4",
+    "fileSize": "640 KB",
+    "date": "2025-11-05",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT076",
+    "brand": "rubis",
+    "category": "Logos",
+    "title": "Logos Rubis 2024 #2",
+    "description": "Ressource logos pour la gamme Rubis millésime 2024.",
+    "year": 2024,
+    "language": "NO",
+    "models": [
+      "R45",
+      "R72"
+    ],
+    "tags": [
+      "caravane",
+      "nouveauté",
+      "vente"
+    ],
+    "fileType": "jpg",
+    "fileSize": "8.1 MB",
+    "date": "2025-02-20",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT077",
+    "brand": "rubis",
+    "category": "Circulaires",
+    "title": "Circulaires Rubis 2026 #1",
+    "description": "Ressource circulaires pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "IT",
+    "models": [
+      "R72"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "media",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "1.2 GB",
+    "date": "2024-02-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT078",
+    "brand": "rubis",
+    "category": "Circulaires",
+    "title": "Circulaires Rubis 2026 #2",
+    "description": "Ressource circulaires pour la gamme Rubis millésime 2026.",
+    "year": 2026,
+    "language": "FI",
+    "models": [
+      "R60"
+    ],
+    "tags": [
+      "2026",
+      "famille",
+      "fiche produit",
+      "nouveauté"
+    ],
+    "fileType": "jpg",
+    "fileSize": "640 KB",
+    "date": "2025-01-17",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT079",
+    "brand": "rubis",
+    "category": "360°",
+    "title": "360° Rubis 2024 #1",
+    "description": "Ressource 360° pour la gamme Rubis millésime 2024.",
+    "year": 2024,
+    "language": "NL",
+    "models": [
+      "R45",
+      "R60"
+    ],
+    "tags": [
+      "famille",
+      "fiche produit",
+      "media"
+    ],
+    "fileType": "pdf",
+    "fileSize": "640 KB",
+    "date": "2024-05-11",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT080",
+    "brand": "rubis",
+    "category": "360°",
+    "title": "360° Rubis 2022 #2",
+    "description": "Ressource 360° pour la gamme Rubis millésime 2022.",
+    "year": 2022,
+    "language": "SE",
+    "models": [
+      "R60"
+    ],
+    "tags": [
+      "compact",
+      "media",
+      "nouveauté"
+    ],
+    "fileType": "pdf",
+    "fileSize": "1.2 GB",
+    "date": "2025-10-29",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT081",
+    "brand": "mini-freestyle",
+    "category": "Bannières web et publicité",
+    "title": "Bannières web et publicité Mini Freestyle 2024 #1",
+    "description": "Ressource bannières web et publicité pour la gamme Mini Freestyle millésime 2024.",
+    "year": 2024,
+    "language": "NL",
+    "models": [
+      "MF300"
+    ],
+    "tags": [
+      "caravane",
+      "famille",
+      "nouveauté"
+    ],
+    "fileType": "jpg",
+    "fileSize": "2.4 MB",
+    "date": "2025-05-08",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT082",
+    "brand": "mini-freestyle",
+    "category": "Bannières web et publicité",
+    "title": "Bannières web et publicité Mini Freestyle 2025 #2",
+    "description": "Ressource bannières web et publicité pour la gamme Mini Freestyle millésime 2025.",
+    "year": 2025,
+    "language": "EN",
+    "models": [
+      "MF300",
+      "MF360"
+    ],
+    "tags": [
+      "camping-car",
+      "media",
+      "premium"
+    ],
+    "fileType": "jpg",
+    "fileSize": "8.1 MB",
+    "date": "2024-07-01",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT083",
+    "brand": "mini-freestyle",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Mini Freestyle 2026 #1",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "SE",
+    "models": [
+      "MF400"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "famille",
+      "vente"
+    ],
+    "fileType": "tool",
+    "fileSize": "640 KB",
+    "date": "2024-03-19",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT084",
+    "brand": "mini-freestyle",
+    "category": "Outils fiche prix 2026",
+    "title": "Outils fiche prix 2026 Mini Freestyle 2026 #2",
+    "description": "Ressource outils fiche prix 2026 pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "SE",
+    "models": [
+      "MF300",
+      "MF400"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "compact",
+      "fiche produit"
+    ],
+    "fileType": "zip",
+    "fileSize": "2.4 MB",
+    "date": "2024-06-09",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT085",
+    "brand": "mini-freestyle",
+    "category": "Circulaires",
+    "title": "Circulaires Mini Freestyle 2026 #1",
+    "description": "Ressource circulaires pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "DE",
+    "models": [
+      "MF400",
+      "MF360"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "compact",
+      "fiche produit"
+    ],
+    "fileType": "zip",
+    "fileSize": "8.1 MB",
+    "date": "2025-12-23",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT086",
+    "brand": "mini-freestyle",
+    "category": "Circulaires",
+    "title": "Circulaires Mini Freestyle 2026 #2",
+    "description": "Ressource circulaires pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "SE",
+    "models": [
+      "MF400"
+    ],
+    "tags": [
+      "2026",
+      "famille",
+      "fiche produit",
+      "media"
+    ],
+    "fileType": "jpg",
+    "fileSize": "110 MB",
+    "date": "2024-09-27",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT087",
+    "brand": "mini-freestyle",
+    "category": "Documents vendeur",
+    "title": "Documents vendeur Mini Freestyle 2026 #1",
+    "description": "Ressource documents vendeur pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "FR",
+    "models": [
+      "MF300",
+      "MF360"
+    ],
+    "tags": [
+      "2026",
+      "media",
+      "nouveauté",
+      "technique"
+    ],
+    "fileType": "zip",
+    "fileSize": "24 MB",
+    "date": "2023-09-08",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT088",
+    "brand": "mini-freestyle",
+    "category": "Documents vendeur",
+    "title": "Documents vendeur Mini Freestyle 2026 #2",
+    "description": "Ressource documents vendeur pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "ES",
+    "models": [
+      "MF400",
+      "MF360"
+    ],
+    "tags": [
+      "2026",
+      "compact",
+      "fiche produit",
+      "media"
+    ],
+    "fileType": "zip",
+    "fileSize": "640 KB",
+    "date": "2023-09-01",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT089",
+    "brand": "mini-freestyle",
+    "category": "Implantations",
+    "title": "Implantations Mini Freestyle 2025 #1",
+    "description": "Ressource implantations pour la gamme Mini Freestyle millésime 2025.",
+    "year": 2025,
+    "language": "IT",
+    "models": [
+      "MF360"
+    ],
+    "tags": [
+      "camping-car",
+      "compact",
+      "technique"
+    ],
+    "fileType": "jpg",
+    "fileSize": "640 KB",
+    "date": "2024-02-15",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT090",
+    "brand": "mini-freestyle",
+    "category": "Implantations",
+    "title": "Implantations Mini Freestyle 2023 #2",
+    "description": "Ressource implantations pour la gamme Mini Freestyle millésime 2023.",
+    "year": 2023,
+    "language": "NO",
+    "models": [
+      "MF360"
+    ],
+    "tags": [
+      "fiche produit",
+      "media",
+      "vente"
+    ],
+    "fileType": "zip",
+    "fileSize": "2.4 MB",
+    "date": "2023-12-18",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT091",
+    "brand": "mini-freestyle",
+    "category": "Essais presse",
+    "title": "Essais presse Mini Freestyle 2022 #1",
+    "description": "Ressource essais presse pour la gamme Mini Freestyle millésime 2022.",
+    "year": 2022,
+    "language": "FI",
+    "models": [
+      "MF400",
+      "MF360"
+    ],
+    "tags": [
+      "caravane",
+      "compact",
+      "vente"
+    ],
+    "fileType": "zip",
+    "fileSize": "1.2 GB",
+    "date": "2025-07-21",
+    "access": [
+      "staff",
+      "press-specialized",
+      "press-general"
+    ]
+  },
+  {
+    "id": "CNT092",
+    "brand": "mini-freestyle",
+    "category": "Essais presse",
+    "title": "Essais presse Mini Freestyle 2026 #2",
+    "description": "Ressource essais presse pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "IT",
+    "models": [
+      "MF360"
+    ],
+    "tags": [
+      "2026",
+      "compact",
+      "famille",
+      "technique"
+    ],
+    "fileType": "zip",
+    "fileSize": "24 MB",
+    "date": "2024-02-29",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT093",
+    "brand": "mini-freestyle",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Mini Freestyle 2026 #1",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "ES",
+    "models": [
+      "MF400",
+      "MF300"
+    ],
+    "tags": [
+      "2026",
+      "camping-car",
+      "fiche produit",
+      "vente"
+    ],
+    "fileType": "pdf",
+    "fileSize": "2.4 MB",
+    "date": "2023-09-11",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT094",
+    "brand": "mini-freestyle",
+    "category": "Calculette masse tractable et places carte grise",
+    "title": "Calculette masse tractable et places carte grise Mini Freestyle 2026 #2",
+    "description": "Ressource calculette masse tractable et places carte grise pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "EN",
+    "models": [
+      "MF300",
+      "MF360"
+    ],
+    "tags": [
+      "2026",
+      "fiche produit",
+      "technique",
+      "vente"
+    ],
+    "fileType": "mp4",
+    "fileSize": "640 KB",
+    "date": "2025-05-19",
+    "access": [
+      "staff",
+      "dealer"
+    ]
+  },
+  {
+    "id": "CNT095",
+    "brand": "mini-freestyle",
+    "category": "Dossiers presse",
+    "title": "Dossiers presse Mini Freestyle 2026 #1",
+    "description": "Ressource dossiers presse pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "FR",
+    "models": [
+      "MF360"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "famille",
+      "fiche produit",
+      "technique"
+    ],
+    "fileType": "pdf",
+    "fileSize": "2.4 MB",
+    "date": "2026-01-06",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  },
+  {
+    "id": "CNT096",
+    "brand": "mini-freestyle",
+    "category": "Dossiers presse",
+    "title": "Dossiers presse Mini Freestyle 2026 #2",
+    "description": "Ressource dossiers presse pour la gamme Mini Freestyle millésime 2026.",
+    "year": 2026,
+    "language": "ES",
+    "models": [
+      "MF360"
+    ],
+    "tags": [
+      "2026",
+      "caravane",
+      "compact",
+      "premium"
+    ],
+    "fileType": "zip",
+    "fileSize": "110 MB",
+    "date": "2024-06-13",
+    "access": [
+      "staff",
+      "press-specialized"
+    ]
+  }
+]
